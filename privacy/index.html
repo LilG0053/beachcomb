@@ -26,7 +26,9 @@
 <p>The app also keeps a few small settings in iCloud: which beaches you turned tide alerts on for, and how many free Suggest ID uses you have left this week.</p>
 
 <h2>Location</h2>
-<p>If you allow it, the app uses your location while you are using it. It does two things with it: it tags a new find with where you found it, and it works out which coast you are on (for example, telling Florida's Gulf side from its Atlantic side) so it can show the right shells and rarities. This happens on your phone. Your location is stored with the find in your iCloud as described above. It leaves Apple's services only if you share that find to a group trip, in which case the find's exact map pin is stored with the group (see Shelling groups below). It is never sent with Suggest ID.</p>
+<p>If you allow it, the app uses your location while you are using it. It does two things with it: it tags a new find with where you found it, and it works out which coast you are on (for example, telling Florida's Gulf side from its Atlantic side) so it can show the right shells and rarities. Your location is stored with the find in your iCloud as described above. It leaves Apple's services only if you share that find to a group trip, in which case the find's exact map pin is stored with the group (see Shelling groups below). It is never sent with Suggest ID.</p>
+<p>When you pick a photo from your library for a new find, the app reads the date and place your camera saved in that photo and fills them in for you. You can change either one before you save. The app reads them on your phone, and only from the photo you pick.</p>
+<p>To turn a map pin into a town name, the app sends the pin's coordinates to Apple's location service. With no signal, it works out the coast on your phone and looks up the town name later.</p>
 
 <h2>Suggest ID</h2>
 <p>Suggest ID is optional. When you tap it, the app sends Google two things: the photo you chose and the name of your coast (like "Gulf"). The photo is re-saved before it is sent, so the location data some cameras store inside image files is not included. Nothing else about you or the find is sent.</p>
@@ -44,6 +46,7 @@
 </ul>
 <p>Who can see it: the members of that group, and nobody else using the app. As the developer, I can also see this data through the Firebase console, because it is stored in my project. I only look at it when I need to fix a problem or when you ask me for help. Google stores and processes it for me as a service provider, under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a>.</p>
 <p>New finds are shared automatically while you are in an active trip, and you can switch that off for any find on the New find screen. If you edit or delete a shared find, the change carries over. Anyone can join a group with its invite code or QR code, so only give them to people you want in it.</p>
+<p>You can report a find or a member of your group. This opens an email to me in your mail app, filled in with the reason and the details I need to look into it, including the group and member IDs. You can read and edit it, and nothing is sent until you send it. I'll see the email address you send it from, and I use the email only to deal with the report. Finds you hide are hidden only on your phone.</p>
 
 <h2>Weather, tides and conditions</h2>
 <p>Beach pages load tides from NOAA, wave readings from NOAA buoys and weather from Apple WeatherKit. These requests use the beach's location or the station's ID, not yours. Tide alerts are scheduled on your phone as local notifications. No push server is involved.</p>
